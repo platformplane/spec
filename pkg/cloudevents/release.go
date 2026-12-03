@@ -26,8 +26,7 @@ type ReleaseCreated struct {
 
 	DeploymentUnits []DeploymentUnit `json:"deployment_units"`
 
-	ViolationSummary     Summary `json:"violation_summary"`
-	VulnerabilitySummary Summary `json:"vulnerability_summary"`
+	FindingsSummary Summary `json:"findings_summary"`
 
 	Refs []DataRef `json:"data_ref"`
 
